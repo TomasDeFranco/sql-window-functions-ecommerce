@@ -1,0 +1,14 @@
+﻿# Generated SQLite database files
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-journal
+
+# DBeaver / Eclipse local metadata
+.project
+.dbeaver/
+.metadata/
+
+# OS files
+.DS_Store
+Thumbs.db

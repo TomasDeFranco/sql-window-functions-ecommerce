@@ -1,0 +1,16 @@
+brand_id,brand_name,country_of_origin,founded_year,website,is_premium
+1,TechPro,China,1971,https://www.techpro.com,true
+2,StyleMax,Alemania,1955,https://www.stylemax.com,false
+3,HomeLife,Japón,2004,https://www.homelife.com,false
+4,SportElite,China,1967,https://www.sportelite.com,true
+5,BookWorld,Alemania,1986,https://www.bookworld.com,false
+6,FunTime,Argentina,2007,https://www.funtime.com,false
+7,BeautyGlow,Alemania,1998,https://www.beautyglow.com,false
+8,FreshFood,Brasil,1953,https://www.freshfood.com,false
+9,GardenPro,Argentina,2016,https://www.gardenpro.com,true
+10,AutoParts,Japón,1968,https://www.autoparts.com,false
+11,GlobalTech,Alemania,1961,https://www.globaltech.com,false
+12,PremiumStyle,Alemania,1999,https://www.premiumstyle.com,false
+13,QualityHome,USA,1968,https://www.qualityhome.com,true
+14,ActiveLife,Alemania,2004,https://www.activelife.com,false
+15,SmartChoice,Argentina,1980,https://www.smartchoice.com,false
