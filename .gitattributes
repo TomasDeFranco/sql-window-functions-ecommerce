@@ -1,0 +1,5 @@
+﻿# Treat source datasets as data, not as the repository's main language
+"Data Set e-comerce/*.csv" linguist-vendored
+
+# Ensure the analysis script is counted as SQL
+*.sql linguist-language=SQL
