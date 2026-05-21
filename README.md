@@ -108,7 +108,7 @@ Nota: DBeaver puede subrayar algunas CTEs como si fueran errores, por ejemplo `m
 
 Este proyecto me ayudó a entender cómo las Window Functions permiten hacer análisis avanzados sin perder granularidad. A diferencia de un `GROUP BY`, que resume filas, las funciones de ventana permiten calcular rankings, comparaciones y acumulados manteniendo el detalle necesario para analizar cada categoría, cliente o período.
 
-## Historia para entrevista
+## Contando este Proyecto
 
 En este proyecto trabajé con datos de e-commerce importados desde CSV a SQLite usando DBeaver. Primero validé la carga de datos y entendí las relaciones entre órdenes, productos, categorías y clientes. Luego desarrollé consultas con Window Functions para rankear productos por categoría, comparar ventas mensuales con `LAG()`, calcular acumulados con `SUM() OVER()` y detectar los mejores clientes por segmento.
 
